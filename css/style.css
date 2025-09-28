@@ -1,0 +1,25 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav > .container > a > div.img > .logo_img {
+  width: 100px !important;
+  height: 55px !important;
+  object-fit: cover !important;
+}
+
+h2 {
+  font-weight: bold;
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
+.bg-custom-green {
+  background-color: #28a745;
+}
+#skills .card:hover {
+  transform: scale(1.03);
+  transition: transform 0.3s ease;
+}
